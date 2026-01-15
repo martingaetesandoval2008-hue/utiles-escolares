@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tienda de Útiles Escolares</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', 'Arial', sans-serif;
+      background: linear-gradient(180deg, #ffe6f0, #e6f7ff);
+    }
+    header {
+      background: linear-gradient(135deg, #ffb6d5, #b6e3ff);
+      color: #333;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.1em;
+    }
+    .container {
+      padding: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      transition: transform 0.2s;
+      border: 3px dashed #ff9acb;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #333;
+    }
+    .price {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #ff6f00;
+      margin: 10px 0;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #4facfe;
+      color: white;
+      text-decoration: none;
+      border-radius: 12px;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #2f80ed;
+    }
+    footer {
+      background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+      color: #333;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: white;
+      border-radius: 50px;
+      padding: 15px 20px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      z-index: 999;
+    }
+    .whatsapp-float:hover {
+      background: #1ebe5d;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📚 Tienda de Útiles Escolares 🎒</h1>
+  <p>Todo lo que necesitas para el colegio, con colores y diversión</p>
+</header>
+
+<div class="container">
+  <div class="products">
+
+    <div class="card"><h3>Set 24 plumones doble punta</h3><p class="price">$4.000 c/u</p></div>
+    <div class="card"><h3>Plasticina triangular 12 colores</h3><p class="price">$1.200 c/u</p></div>
+    <div class="card"><h3>Lápices de colores punta gruesa (12)</h3><p class="price">$1.000 c/u</p></div>
+    <div class="card"><h3>12 lápices colores + grafito + sacapuntas</h3><p class="price">$1.500 c/u</p></div>
+    <div class="card"><h3>Sacapuntas simple con depósito</h3><p class="price">$500 c/u</p></div>
+    <div class="card"><h3>Sacapuntas pequeño sin depósito</h3><p class="price">$300 c/u</p></div>
+    <div class="card"><h3>Sacapuntas con depósito y diseños infantiles</h3><p class="price">$1.000 c/u</p></div>
+    <div class="card"><h3>Set 12 plumones estilo Sharpie</h3><p class="price">$2.500 c/u</p></div>
+    <div class="card"><h3>Set 24 plumones tradicionales</h3><p class="price">$2.000 c/u</p></div>
+    <div class="card"><h3>Set 6 destacadores infantiles</h3><p class="price">$2.000 c/u</p></div>
+    <div class="card"><h3>Set 12 lápices grafito</h3><p class="price">$1.500 c/u</p></div>
+    <div class="card"><h3>Tijera escolar</h3><p class="price">$1.000 c/u</p></div>
+    <div class="card"><h3>Set 12 lapiceras glitter</h3><p class="price">$2.500 c/u</p></div>
+    <div class="card"><h3>Goma de borrar miga grande</h3><p class="price">$500 c/u</p></div>
+    <div class="card"><h3>Pegamento en barra mediano</h3><p class="price">$800 c/u</p></div>
+    <div class="card"><h3>Compás con lápiz pequeño</h3><p class="price">$700 c/u</p></div>
+    <div class="card"><h3>Set de reglas</h3><p class="price">$1.500 c/u</p></div>
+    <div class="card"><h3>Cola fría</h3><p class="price">$1.200 c/u</p></div>
+    <div class="card"><h3>Caja lápiz grafito hexagonal con goma</h3><p class="price">$2.000 c/u</p></div>
+    <div class="card"><h3>Lapicera azul / negra / roja</h3><p class="price">$300 c/u</p></div>
+    <div class="card"><h3>Estuche K-pop Huntrix</h3><p class="price">$2.500 c/u</p></div>
+    <div class="card"><h3>Lonchera térmica</h3><p class="price">$2.000 c/u</p></div>
+    <div class="card"><h3>Mochila infantil pre-escolar 3D</h3><p class="price">$7.500 c/u</p></div>
+    <div class="card"><h3>Pack 10 cuadernos college matemáticas 7mm</h3><p class="price">$9.500</p></div>
+    <div class="card"><h3>Cuaderno croquis college 100 hojas</h3><p class="price">$900 c/u</p></div>
+    <div class="card"><h3>Cuaderno universitario tapa dura doble espiral</h3><p class="price">$2.000 c/u</p></div>
+    <div class="card"><h3>Pack 5 cuadernos Arturo Vidal</h3><p class="price">$8.000</p></div>
+    <div class="card"><h3>Pack 10 cuadernos Hello Kitty</h3><p class="price">$15.000</p></div>
+    <div class="card"><h3>Cuaderno triple</h3><p class="price">$5.000 c/u</p></div>
+    <div class="card"><h3>Cuaderno Stitch tapa dura doble espiral</h3><p class="price">$2.000 c/u</p></div>
+    <div class="card"><h3>Mochila escolar 3D con estuche incluido</h3><p class="price">$15.000 c/u</p></div>
+
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Tienda de Útiles Escolares • Diseñada para niños 🎨</p>
+  <p>📲 Compras por WhatsApp: +56 9 8712 9241</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/56987129241?text=Hola%20quiero%20hacer%20una%20compra%20de%20%C3%BAtiles%20escolares" target="_blank">💬 WhatsApp</a>
+
+</body>
+</html>
